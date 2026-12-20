@@ -1,0 +1,16 @@
+{
+ "LICENSE": "d0bec7f053a699092952618ba49b06af9d8f383252081996725aa58f4e46e55a",
+ "README.md": "77ed162afb252a03af00e02bef53e23df4561981576fbb2900fe3ff926136e8f",
+ "code/lc_fmd.py": "7a202b5bf31f553cc4c6b80d1cbfc1b138fe37b997c684bdb179e064e9e5e616",
+ "results/tables/S1_overlap.csv": "0a92f8a59640455e7d58d8ff08fde1ab5a9039db7a114340d5ee9a6000deaa2a",
+ "results/tables/S2_GATES_profile.csv": "3e0918a6e09c844fd01ab75e52b42085a76a253f94a160f173ca61373003926a",
+ "results/tables/T0_flow.csv": "6c8401fba32aaf03a13ebd0a51396cfef4f841a4bae74f83f259487047aa1d0a",
+ "results/tables/T0_run.json": "b6bf538d610f78efb208693c2dffd26fd93265fd1f9d35210768821f77b236ea",
+ "results/tables/T1_long_covid_and_FMD_by_group.csv": "87b37c7bf27c0651c6712dd9818a112db772445d39fc5d21f45a6fec424d65af",
+ "results/tables/T2_main_sensitivity_replication.csv": "40401e8415969012a236c4710e69fd671c658d530c834b4df8720fd46c5144e9",
+ "results/tables/T3_dose_activity_limitation.csv": "ea2578a5610410fe51b0441a0619703619c21413d0db78d45a319965cb4b48df",
+ "results/tables/T5_best_linear_projection.csv": "02ba15227f637cd67b6c5d9ebecbd5681fffd2a1212af547e44c42d069e551df",
+ "results/tables/T6_modifier_tests.csv": "df030eac8529f879357baa64e17c3be4ae6be351b39e3b92915287ee87b314e5",
+ "results/tables/T7_GATES_quintiles.csv": "0743c0411d8ab3a11dfe9384bad74e6f9276e91519123f9ea7248dd4ec87d5ca",
+ "results/tables/T8_subgroup_effects.csv": "cb3043d122b6abdf1c2cd3a249624ddeaff27a4b2776ef79abf747a73a0b651e"
+}
