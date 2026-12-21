@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+type: software
+title: "Long COVID and Frequent Mental Distress in US Adults: A Doubly Robust Analysis of BRFSS 2023 (code and aggregated results)"
+authors:
+  - family-names: Khataibeh
+    given-names: Moayad Hussain
+    affiliation: "Department of Medical Sciences, College of Applied Medical Sciences, Amman Arab University, Amman, Jordan"
+    email: m.khataibeh@aau.edu.jo
+    orcid: "https://orcid.org/0000-0001-5796-8280"
+version: 1.1.0
+date-released: 2026-12-21
+license: MIT
+repository-code: "https://github.com/MowafaqAlzboon/MS-2026-019-long-covid-fmd-brfss"
+doi: 10.5281/zenodo.25443430

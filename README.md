@@ -2,7 +2,7 @@
 
 Code and aggregated results of the study **Long COVID and Frequent Mental Distress in US Adults: A Doubly Robust Analysis of BRFSS 2023** (MS-2026-019).
 
-Author: Mowafaq Salem Alzboon, College of Applied Medical Sciences, Amman Arab University, Jordan (m.alzboon@aau.edu.jo).
+Author: Moayad Hussain Khataibeh (ORCID 0000-0001-5796-8280; m.khataibeh@aau.edu.jo), Department of Medical Sciences, College of Applied Medical Sciences, Amman Arab University, Amman, Jordan.
 
 ## Contents
 - `code/` — the analysis code that produced the results.
